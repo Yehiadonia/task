@@ -1,0 +1,22 @@
+#head {
+  background-color: #016b61;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding: 20px 0 20px 0;
+  align-items: center;
+  width: 100%;
+}
+#seach-login {
+  display: flex;
+  justify-content: space-between;
+}
+#searchbar {
+  margin-right: 20px;
+}
+#login-button {
+  background-color: transparent;
+  border: none;
+  color: #e5e9c5;
+  cursor: pointer;
+}

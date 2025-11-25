@@ -1,0 +1,9 @@
+<div class="posts">
+  @for(post of posts;track post.id){
+  <div class="post-card">
+    <header class="title">{{ post.title }}</header>
+    <p class="body">{{ post.body }}</p>
+    <button id="seemore" [routerLink]="['/post', post.id]">see more</button>
+  </div>
+  }
+</div>

@@ -1,0 +1,19 @@
+@if(post) {
+<div id="post">
+  <p class="title">{{ post.title }}</p>
+  <p>{{ post.body }}</p>
+  <div id="buttons"></div>
+  <div class="back-and-comment">
+    <div class="comment-section">
+      <button id="comment" (click)="toggle()">
+        {{ isToggled ? 'Hide comments' : 'show comments' }}
+      </button>
+      <button id="backbutton" routerLink="/">posts</button>
+    </div>
+  </div>
+</div>
+@if(isToggled){
+<app-comments-component class="comment-section" [postid]="post.id"></app-comments-component>
+} } @else {
+<p>post not foundd</p>
+}

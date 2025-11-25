@@ -1,0 +1,8 @@
+<div id="comments">
+  @for (comment of comments;track comment.id){
+  <div id="comment">
+    <p class="title">{{ comment.name }}</p>
+    <p>{{ comment.body }}</p>
+  </div>
+  }
+</div>

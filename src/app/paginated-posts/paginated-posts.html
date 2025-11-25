@@ -1,0 +1,20 @@
+<div class="posts">
+  @for(post of getPostsPerPage();track post.id ) {
+  <div class="post-card">
+    <header class="title">{{ post.title }}</header>
+    <p class="body">{{ post.body }}</p>
+    <button id="seemore" [routerLink]="['/post', post.id]">see more</button>
+  </div>
+  }
+</div>
+<div class="twobuttons">
+  <div>
+    @if(this.currentpage>1) {
+    <button id="seemore" (click)="prevpage()">Perv page</button>
+    }
+  </div>
+  <div>
+    @if(this.TotalPages!==this.currentpage){
+    <button id="seemore" (click)="nextpage()">Next page</button>}
+  </div>
+</div>

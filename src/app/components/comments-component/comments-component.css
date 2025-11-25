@@ -1,0 +1,43 @@
+#comment {
+  background-color: #518383;
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  padding-left: 20px;
+  padding-top: 20px;
+  border-radius: 20px;
+  color: #eaedd1;
+  padding-right: 20px;
+}
+#back {
+  align-self: flex-end;
+  margin-bottom: 10px;
+  margin-right: 10px;
+  background-color: #016b61;
+  border: none;
+  border-radius: 20px;
+  padding: 10px;
+  color: #e5e9c5;
+  cursor: pointer;
+}
+#comments {
+  background-color: #518383;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  max-width: 500px;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  padding-left: 20px;
+  padding-top: 20px;
+  border-radius: 20px;
+  color: #eaedd1;
+  padding-right: 20px;
+}
+.title {
+  font-weight: bold;
+  text-decoration: underline;
+  color: #f2f4e3;
+}
