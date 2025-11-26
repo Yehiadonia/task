@@ -8,9 +8,8 @@ describe('FullPost', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [FullPost]
-    })
-    .compileComponents();
+      imports: [FullPost],
+    }).compileComponents();
 
     fixture = TestBed.createComponent(FullPost);
     component = fixture.componentInstance;

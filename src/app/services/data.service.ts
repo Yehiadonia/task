@@ -3,6 +3,7 @@ import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { Comment } from '../models/interface';
 import { Post } from '../models/interface';
+import { user } from '../models/interface';
 
 @Injectable({ providedIn: 'root' })
 export class DataService {
@@ -21,5 +22,9 @@ export class DataService {
 
   getPostId(id: number): Observable<Post> {
     return this.httpClinet.get<Post>(`${this.apiurl}/${id}`);
+  }
+  private userapi = 'https://jsonplaceholder.typicode.com/users';
+  getAllusers(): Observable<user[]> {
+    return this.httpClinet.get<user[]>(this.userapi);
   }
 }

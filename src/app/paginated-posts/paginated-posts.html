@@ -1,6 +1,8 @@
 <div class="posts">
   @for(post of getPostsPerPage();track post.id ) {
+
   <div class="post-card">
+    <div class="username">username</div>
     <header class="title">{{ post.title }}</header>
     <p class="body">{{ post.body }}</p>
     <button id="seemore" [routerLink]="['/post', post.id]">see more</button>

@@ -3,6 +3,9 @@ import { Post } from '../models/interface';
 import { postService } from '../components/post/post-component/post.service';
 import { PostComponent } from '../components/post/post-component/post-component';
 import { RouterLink } from '@angular/router';
+import { UsersComponent } from '../components/users-component/users-component';
+import { user } from '../models/interface';
+import { UserService } from '../components/users-component/user-service';
 
 @Component({
   selector: 'app-paginated-posts',
@@ -40,4 +43,8 @@ export class PaginatedPosts implements OnInit {
   toggle() {
     this.isToggled = true;
   }
+  getuser(this.postId){
+return this.userserivce.
+  }
+  
 }

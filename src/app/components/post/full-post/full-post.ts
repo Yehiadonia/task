@@ -4,7 +4,8 @@ import { postService } from '../post-component/post.service';
 import { Post } from '../../../models/interface';
 import { PostComponent } from '../post-component/post-component';
 import { CommentsComponent } from '../../comments-component/comments-component';
-
+import { UsersComponent } from '../../users-component/users-component';
+import { user } from '../../../models/interface';
 @Component({
   selector: 'app-full-post',
   imports: [RouterLink, CommentsComponent],
