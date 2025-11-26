@@ -8,5 +8,6 @@ export class CommentService {
   constructor(private dataserive: DataService) {}
   GetAllComments() {
     return this.dataserive.getAllComments();
+    console.log('dd');
   }
 }
